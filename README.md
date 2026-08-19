@@ -1,3 +1,3 @@
 # 2_hr_agent
 
-hello world！！！
+这是一个企业级RAG知识库智能问答助手
